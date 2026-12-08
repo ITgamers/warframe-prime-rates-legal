@@ -7,7 +7,7 @@ permalink: /privacy/
 
 **Warframe Prime Rates** · by Gabriel Jovellar
 
-**Effective:** October 28, 2026
+**Effective:** December 8, 2026
 
 ## The short version
 
@@ -162,11 +162,13 @@ is available.
 
 ## Overwolf and advertising
 
+Warframe Prime Rates uses services provided by Overwolf Ltd. (“Overwolf”). Any information Overwolf processes in connection with those services is governed by [Overwolf’s privacy policy](https://legal.overwolf.com/docs/overwolf/website/privacy-policy/).
+
 Warframe Prime Rates is distributed through **Overwolf**, and the ads in the
 app are served by Overwolf's advertising platform. Overwolf and its advertising
 partners may collect information such as device identifiers, usage data and
 how you interact with ads, under **Overwolf's privacy policy**
-([legal.overwolf.com](https://legal.overwolf.com)).
+([legal.overwolf.com](https://legal.overwolf.com/docs/overwolf/website/privacy-policy/)).
 
 Where the law requires it, the app asks for your consent before any ad is
 shown. You can review or change your choice at any time in the app under
